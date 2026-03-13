@@ -16,3 +16,5 @@
 9. On the `environment.ts` file, put the value of the `Publishable` from step 6 in the `supabaseKey` field.
 10. Start the Angular project by executing command `ng serve` or by starting the Angular CLI server config (if using Webstorm).
 11. Profit!
+
+Next: User Creation
