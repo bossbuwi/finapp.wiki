@@ -17,4 +17,4 @@
 10. Start the Angular project by executing command `ng serve` or by starting the Angular CLI server config (if using Webstorm).
 11. Profit!
 
-Next: User Creation
+Next: [User Creation](https://github.com/bossbuwi/finapp/wiki/User-Creation)
